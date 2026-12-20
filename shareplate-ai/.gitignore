@@ -1,0 +1,7 @@
+node_modules
+.env
+data/*.db*
+uploads/*
+receipts
+__pycache__
+data/.jwt_secret
